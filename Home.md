@@ -7,3 +7,7 @@
 # # 23# # 
 
 [Hexlet/webinars](https://github.com/Hexlet/webinars/wiki)
+
+**Развлечения:**
+Посмотреть кино
+
