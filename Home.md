@@ -9,5 +9,5 @@
 [Hexlet/webinars](https://github.com/Hexlet/webinars/wiki)
 
 **Развлечения:**
-Посмотреть кино
+[Посмотреть кино](https://github.com/Darlikino/Hello-Word/wiki/%D0%9A%D0%B8%D0%BD%D0%BE)
 
