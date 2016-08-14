@@ -8,10 +8,13 @@
 
 [Hexlet/webinars](https://github.com/Hexlet/webinars/wiki)
 
-Ссылки на изучение Python
+### Ссылки на изучение Python:
+
 1)[Python 3 для начинающих](https://pythonworld.ru/samouchitel-python)
 
 2)[Checkio](https://checkio.org/profile/login/?next=/station/home/)
+
+3)[Codecademy](https://www.codecademy.com/learn)
 **Развлечения:**
 [Посмотреть кино](https://github.com/Darlikino/Hello-Word/wiki/%D0%9A%D0%B8%D0%BD%D0%BE)
 
