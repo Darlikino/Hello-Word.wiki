@@ -14,7 +14,7 @@
 
    4)[ИНТУИТ](http://www.intuit.ru/studies/courses/49/49/info)
 
-`   >  `5)[younjlinux](http://younglinux.info/python.php)
+`   ``  `5)[younjlinux](http://younglinux.info/python.php)
 
 *     6)[Stepic. 2 курс](https://stepic.org/course/Python-%D0%BE%D1%81%D0%BD%D0%BE%D0%B2%D1%8B-%D0%B8-%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5-512/syllabus)
 1.     7)[Google for Education](https://developers.google.com/edu/python/)
