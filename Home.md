@@ -8,9 +8,9 @@
 
 1)[Python 3 для начинающих](https://pythonworld.ru/samouchitel-python)
 
- 2)[Checkio](https://checkio.org/profile/login/?next=/station/home/)
+   2)[Checkio](https://checkio.org/profile/login/?next=/station/home/)
 
-  3)[Codecademy](https://www.codecademy.com/learn)
+   3)[Codecademy](https://www.codecademy.com/learn)
 
    4)[ИНТУИТ](http://www.intuit.ru/studies/courses/49/49/info)
 
