@@ -4,6 +4,8 @@
 
 [Hexlet/webinars](https://github.com/Hexlet/webinars/wiki)
 
+### Изучаем Python
+
 ### Ссылки на изучение Python:
 
 *  1)[Python 3 для начинающих](https://pythonworld.ru/samouchitel-python)
