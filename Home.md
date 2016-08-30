@@ -24,7 +24,7 @@
 
 *  8) [Pythonic way](http://pythonicway.com/)
 
-Задачки:
+### Задачки:    
 [pythontutor.ru](http://pythontutor.ru/)
 
 ### Развлечения:
