@@ -26,7 +26,7 @@
 
 ### Задачки:    
 [pythontutor.ru](http://pythontutor.ru/)    
-[stepic.org](stepic.org)
+[stepic.org](http://stepic.org)
 
 ### Развлечения:
 
