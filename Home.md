@@ -1,4 +1,4 @@
-Пробуем писать Вику
+Пробуем писать Вику    
 http://www.pythonchallenge.com/pc/def/equality.html
 
 
