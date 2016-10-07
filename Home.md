@@ -2,7 +2,8 @@
 http://www.pythonchallenge.com/pc/def/equality.html    
 https://www.codeeval.com/accounts/login/?name=/dashboard/    
 https://www.codewars.com/join?language=python    
-https://www.youtube.com/watch?v=-R_VR_Y5g8c
+https://www.youtube.com/watch?v=-R_VR_Y5g8c    
+https://www.hackerrank.com/contests/pythonist/challenges/python-sort-sort
 
 
 
